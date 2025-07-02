@@ -1,0 +1,29 @@
+@import "tailwindcss";
+ button{
+    width: 100px;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 4px;
+    text-align: center;
+    background-color: rgb(219, 133, 219);
+ }
+ button:hover{
+    background: linear-gradient(to right, rgb(193, 188, 188),fuchsia);
+ }
+ .btn1{
+    height: 30px;
+    background-color: red;
+    width: 40px;
+    text-align: center;
+    margin: 2px;
+        padding: 3px;
+ }
+  .btn2{
+    margin: 2px;
+    padding: 3px;
+    text-align: center;
+    height: 30px;
+    background-color: greenyellow;
+    width: 40px;
+ }
