@@ -53,7 +53,7 @@ function EditA({props}) {
     
     <div>
       <Home/>
-     <h1 className='text-center'>Edit Categorie</h1>
+     <h1 className='text-center'>Edit Article</h1>
       <div className="bg-black rounded-2xl items-center text-white text-lg border-1 p-2 flex flex-col justify-center w-[50%] m-auto">
         <label htmlFor="">Nom</label>
         <input type="text" name='nom' className='mb-2 w-[50%] border-1 rounded-lg p-[4px]'

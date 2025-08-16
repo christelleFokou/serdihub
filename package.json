@@ -12,12 +12,16 @@
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
+    "@hookform/resolvers": "^5.2.1",
     "@tailwindcss/vite": "^4.1.11",
     "axios": "^1.10.0",
+    "bootstrap": "^5.3.7",
     "emailjs-com": "^3.2.0",
+    "qrcode.react": "^4.2.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-hook-form": "^7.61.1",
+    "react-qrcode-logo": "^4.0.0",
     "react-router-dom": "^7.6.3",
     "tailwindcss": "^4.1.11",
     "yup": "^1.6.1"
